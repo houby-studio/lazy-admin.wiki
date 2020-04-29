@@ -6,7 +6,7 @@ This module allows PowerShell to store and retrieve credentials in Windows Crede
 
 Lazy Admin uses this module to store credentials and load them when needed. This module is not required, but allows application to use credentials multiple times without prompting user. Most importantly it can store administrator credentials used to login to Lazy Admin.
 
-## Instalaltion
+## Installation
 
 [Official Module Website](https://www.powershellgallery.com/packages/CredentialManager)
 
