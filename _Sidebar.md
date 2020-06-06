@@ -2,7 +2,7 @@
 
 * About Lazy Admin
 * Download and install
-* Setup environment
+* [Setup environment](Setup-environment)
 
 ## User's guide
 
