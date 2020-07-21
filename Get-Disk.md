@@ -1,24 +1,24 @@
 # Script definition information
 
-Module: base-module-example  
-Friendly Name: Get disk information  
-Description: Retrieves information like index, model, size and operational status.  
-Uses login object: Yes  
-Returns: PSObject
+**Module**: base-module-example  
+**Friendly Name**: Get disk information  
+**Description**: Retrieves information like index, model, size and operational status.  
+**Uses login object**: Yes  
+**Returns**: PSObject
 
-## Parameters:
+## Parameters
 
-### ComputerName
+#### ComputerName
 Format: `-ComputerName {{ComputerName}}`  
 Type: String  
 Required: true
 
-### Number
+#### Number
 Format: `-Number {{Number}}`  
 Type: Number  
 Required: false
 
-### Command block:
+### Command block
 ```powershell
 Invoke-Command {{ComputerName}} -Credential $Global:CredentialObject -ScriptBlock { Get-Disk {{Number}} | Select-Object Number, FriendlyName, OperationalStatus, @{n='Size';e={[math]::Round($_.Size / 1GB)}} | ConvertTo-Json -Compress }
 ```
