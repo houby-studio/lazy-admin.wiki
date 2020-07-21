@@ -36,3 +36,17 @@
   * Settings Page breakdown
   * About Page breakdown
   * Command execution
+
+## Base module example
+
+* [Module Overview](Module-overview)
+* [Get-Disk](Get-Disk)
+* [Get-Help](Get-Help)
+* [Invoke-CommandInSession](Invoke-CommandInSession)
+* [Invoke-Command](Invoke-Command)
+* [Start-PowerShell](Start-PowerShell)
+* [Test-Connection](Test-Connection)
+* [Test-Parameters](Test-Parameters)
+* [Stop-Process](Stop-Process)
+* [Stop-ProcessesArray](Stop-ProcessesArray)
+* [Get-Definition](Get-Definition)
