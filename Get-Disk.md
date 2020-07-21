@@ -19,6 +19,7 @@ Type: Number
 Required: false
 
 ### Command block
+
 ```powershell
 Invoke-Command {{ComputerName}} -Credential $Global:CredentialObject -ScriptBlock { Get-Disk {{Number}} | Select-Object Number, FriendlyName, OperationalStatus, @{n='Size';e={[math]::Round($_.Size / 1GB)}} | ConvertTo-Json -Compress }
 ```
