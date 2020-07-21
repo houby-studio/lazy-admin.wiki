@@ -48,5 +48,6 @@
 * [Test-Connection](Test-Connection)
 * [Test-Parameters](Test-Parameters)
 * [Stop-Process](Stop-Process)
+* [Stop-Processes](Stop-Processes)
 * [Stop-ProcessesArray](Stop-ProcessesArray)
 * [Get-Definition](Get-Definition)
