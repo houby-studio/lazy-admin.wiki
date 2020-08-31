@@ -1,3 +1,5 @@
+We provide EXE installer, which may be deployed and customized with command line arguments, allowing you to deploy it automatically with tools like SCCM. You can download latest installer on [Release page](https://github.com/houby-studio/lazy-admin/releases/latest). Lazy Admin comes with automatic updates, which will check for updates, downloads and installs them once you close application, making for effortless and painless management.
+
 # Installation command line parameters
 
 ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) **WARNING**  
