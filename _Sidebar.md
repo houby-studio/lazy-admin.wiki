@@ -19,6 +19,7 @@
 
 * [Deployment](Deployment)
 * Group Policy
+* [Custom translation](Custom-translation)
 * Definitions files
   * Master definition file
     * Basic parameters
