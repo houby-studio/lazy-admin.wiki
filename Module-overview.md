@@ -1,7 +1,7 @@
 # Description
 
 Lazy Admin ships by default with two example modules, which you can load to your Lazy Admin app and try them out, to get feel of how Lazy Admin works.  
-One of them is **base-module-example**, which can be found in [git repo](https://github.com/houby-studio/lazy-admin/blob/master/scripts-definitions/base-module-example.json)  
+One of them is **base-module-example**, which can be found in [git repo](https://github.com/houby-studio/lazy-admin/blob/master/scripts-definitions/base-module-example.json).  
 
 # Uses
 
