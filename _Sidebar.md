@@ -1,12 +1,12 @@
 ## Getting started
 
-* About Lazy Admin
-* Download and install
-* [Setup environment](Setup-environment)
+* [Welcome to wiki](Home)
+* [Download and install](Download-and-Install)
+* [Requirements](Requirements)
 
 ## User's guide
 
-* How to use
+* [How to use](How-to-use)
 * Commands output
 * Workflows
 * Components

@@ -10,3 +10,7 @@ Simple download and install as described below usually suffices for most users. 
 > ![#c5f015](https://via.placeholder.com/15/c5f015/000000?text=+) Note: Houby Studio is nonprofit organization and we cannot afford valid code signing certificate.  
 For that reason, Windows will warn you multiple times when downloading Lazy Admin installer.  
 If you do not trust it, you can review our code and build application yourself. That's what open source is for after all.
+
+## [Where next](Requirements)
+
+You should check what is required for flawless Lazy Admin experience, please go to [Requirements](Requirements) page.

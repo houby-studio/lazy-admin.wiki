@@ -31,4 +31,6 @@ Users part, for anyone who will use it as end user, who will run commands, expor
 
 Both should probably start with Downloading and installing of Lazy Admin. Application comes by default with sample definitions, which you may try to see what is Lazy Admin capable of.
 
-[Head over to Download and install](download-and-install)
+## [Where next](Download-and-Install)
+
+[Head over to Download and install](Download-and-Install) to learn how to install Lazy Admin.
