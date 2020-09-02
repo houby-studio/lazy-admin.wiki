@@ -7,13 +7,12 @@
 ## User's guide
 
 * [How to use](How-to-use)
+* [Login Page](Login-Page)
+* Scripts Page
+* Settings Page
+* About Page
 * Commands output
 * Workflows
-* Components
-  * Login Page
-  * Scripts Page
-  * Settings Page
-  * About Page
 
 ## Administrator's guide
 
