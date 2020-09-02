@@ -6,6 +6,8 @@
 
 Lazy Admin is open source desktop application for both PowerShell developers and users. Get your functions and scripts closer to your colleagues by bringing them to UI. Create JSON definitions, which may be as simple as **name** and **command block** or as complex as multiple commands chained together, passing results to next one, with online help, parameters and more. Deployment should be easy with installer supporting silent installation and other parameters. Couple that with available ADM and ADMX templates to setup your environment in no time!
 
+<img src="img/LazyAdmin-Transition.png" alt="Lazy Admin transition" width="100%" />
+
 ## Main features
 
 - Automatic application and definitions updates
