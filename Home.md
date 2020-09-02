@@ -1,3 +1,5 @@
+<img src="img/LazyAdmin-Logo.png" alt="Lazy Admin logo" align="right" />
+
 # Welcome to Lazy Admin Wiki!
 
 ## Introduction
@@ -18,19 +20,19 @@ Lazy Admin is open source desktop application for both PowerShell developers and
 
 ## Target audience
 
-- Single PowerShell user or developer, who wants to access commonly used function easily in simple UI application
+- Single PowerShell user or developer, who wants to access commonly used functions easily
 - Single PowerShell developer, who wants to allow helpdesk staff to use certain scripts and commands without deeper knowledge
 - Multiple PowerShell users or developers, who each maintains their own modules, which are consolidated to single application
 - Or anyone who uses PowerShell. Let us know your story and how you use Lazy Admin!
 
 ## Getting Started
 
-Wiki is split mainly to two parts.  
-Administrators part, who will maintain scripts definitions and probably also underlying functions and scripts.  
-Users part, for anyone who will use it as end user, who will run commands, export them and so on.  
+Wiki is split mainly to two parts:  
+- **Administrators** part, who will maintain scripts definitions and probably also underlying functions and scripts.  
+- **Users** part, for anyone who will use it as end user, who will run commands, export them and so on.  
 
-Both should probably start with Downloading and installing of Lazy Admin. Application comes by default with sample definitions, which you may try to see what is Lazy Admin capable of.
+Both should probably start with Downloading and installing. Application comes by default with sample definitions, which you may try to see what is Lazy Admin capable of.
 
 ## [Where next](Download-and-Install)
 
-[Head over to Download and install](Download-and-Install) to learn how to install Lazy Admin.
+Head over to [Download and install](Download-and-Install) page to learn how to install Lazy Admin.

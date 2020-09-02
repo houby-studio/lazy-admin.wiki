@@ -61,4 +61,4 @@ function Set-SystemLocaleOverride ([bool]$UTF8)
 
 ## [Where next](How-to-use)
 
-[Head over to How to use](How-to-use) to learn how to use Lazy Admin as end user.
+Now when you have Lazy Admin installed, it is time to learn how to use it. Head over to [How to use](How-to-use) page to learn how to use Lazy Admin as end user.
