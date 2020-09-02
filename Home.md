@@ -10,7 +10,6 @@ Lazy Admin is open source desktop application for both PowerShell developers and
 
 ## Main features
 
-- Automatic application and definitions updates
 - Flexible input forms, allowing usage of parameter types: String, Number, ScriptBlock, Switch, Boolean, Select and Multiselect
 - Parameters can be additionally configured: required or optional, contain preformatted text next to inputted value and so on
 - Command inputs and results can be saved to history, where they can be viewed or run again
@@ -19,6 +18,7 @@ Lazy Admin is open source desktop application for both PowerShell developers and
 - Additional languages can be loaded via registry value, which may be set via GPO
 - Commands can also contain definition for online service login, allowing you to login to services like Azure or Exchange
 - Commands can display their progress, separated from results
+- Automatic application and definitions updates
 
 ## Target audience
 
@@ -30,8 +30,8 @@ Lazy Admin is open source desktop application for both PowerShell developers and
 ## Getting Started
 
 Wiki is split mainly to two parts:  
-- **Administrators** part, who will maintain scripts definitions and probably also underlying functions and scripts.  
-- **Users** part, for anyone who will use it as end user, who will run commands, export them and so on.  
+- **Administrators** part, for users, who will maintain scripts definitions and probably also underlying functions and scripts.  
+- **Users** part, for anyone who will use it as end user, who runs commands, exports them and so on.  
 
 Both should probably start with Downloading and installing. Application comes by default with sample definitions, which you may try to see what is Lazy Admin capable of.
 

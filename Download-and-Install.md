@@ -1,4 +1,6 @@
-Simple download and install as described below usually suffices for most users. If you want to customize your installation and install additional components, head over to [Deployment](Deployment) page and learn how to install Lazy Admin from command line.
+<img src="img/Download-Icon.png" alt="Lazy Admin logo" align="right" width="150" />
+
+> ![#c5f015](https://via.placeholder.com/15/c5f015/000000?text=+) Note: Simply downloading and installing as described below usually suffices for most users. If you want to customize your installation and install additional components, head over to [Deployment](Deployment) page and learn how to install Lazy Admin from command line.
 
 ## Standard installation
 
