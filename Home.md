@@ -11,13 +11,13 @@ Lazy Admin is open source desktop application for both PowerShell developers and
 ## Main features
 
 - Flexible input forms, allowing usage of parameter types: String, Number, ScriptBlock, Switch, Boolean, Select and Multiselect
-- Parameters can be additionally configured: required or optional, contain preformatted text next to inputted value and so on
-- Command inputs and results can be saved to history, where they can be viewed or run again
-- Export results, be it tables, which are exported to CSV or raw text, which are copied to clipboard
-- Whole application is multilingual, allowing your scripts definitions to be so as well
-- Additional languages can be loaded via registry value, which may be set via GPO
-- Commands can also contain definition for online service login, allowing you to login to services like Azure or Exchange
-- Commands can display their progress, separated from results
+- Parameters can be additionally defined, whether they are required, contain additional formatting or include additional help text.
+- Command you execute can be saved to history, where results can be viewed or commands may be run again with same parameters
+- Export results to CSV or clipboard
+- Application is multilingual, allowing your scripts definitions to be so as well
+- Additional languages can be loaded externally and may be set via GPO
+- Commands support online service logins, allowing you to login to services like Azure or Exchange before executing command
+- Commands can display their progress and separate it from results
 - Automatic application and definitions updates
 
 ## Target audience
