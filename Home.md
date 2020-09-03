@@ -21,7 +21,7 @@ Lazy Admin is open source desktop application for both PowerShell developers and
 ## Target audience
 
 - Single PowerShell user or developer, who wants to access commonly used functions easily
-- Single PowerShell developer, who wants to allow helpdesk staff to use certain scripts and commands without deeper knowledge
+- PowerShell developer(s), who wants to allow helpdesk staff to use certain scripts and commands without deeper knowledge
 - Multiple PowerShell users or developers, who each maintains their own modules, which are consolidated to single application
 - Or anyone who uses PowerShell. Let us know your story and how you use Lazy Admin!
 
