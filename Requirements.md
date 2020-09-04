@@ -1,3 +1,5 @@
+<img src="img/Requirements-Icon.png" alt="Lazy Admin logo" align="right" width="150" />
+
 > ![#c5f015](https://via.placeholder.com/15/c5f015/000000?text=+) Note: Lazy Admin should work on most Windows computers without further changes, but it is being tested only on Windows 10 64-bit ones.
 
 # Credential Manager

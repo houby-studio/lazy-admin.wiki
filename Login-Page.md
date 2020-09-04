@@ -1,5 +1,3 @@
-# Login Page
-
 When you launch Lazy Admin, you will be greeted with simple Login Page. There you can change your display language and proceed to application.
 
 Many companies utilize multiple accounts for administrators. Very often administrator uses their computer with regular account and uses administrator account only when required for certain tasks. With this in mind, we provide way to use alternate credentials within Lazy Admin.
