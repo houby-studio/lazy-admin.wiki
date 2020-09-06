@@ -61,6 +61,6 @@ function Set-SystemLocaleOverride ([bool]$UTF8)
 
 - Windows 10 64-bit
 
-## [Where next](How-to-use)
+## [Where next](How-to-Use)
 
-Now when you have Lazy Admin installed, it is time to learn how to use it. Head over to [How to use](How-to-use) page to learn how to use Lazy Admin as end user.
+Now when you have Lazy Admin installed, it is time to learn how to use it. Head over to [How to Use](How-to-Use) page to learn how to use Lazy Admin as end user.

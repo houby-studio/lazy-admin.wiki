@@ -1,24 +1,25 @@
 ## Getting started
 
-* [Welcome to wiki](Home)
-* [Download and install](Download-and-Install)
+* [Welcome to Wiki](Home)
+* [Download and Install](Download-and-Install)
 * [Requirements](Requirements)
 
 ## User's guide
 
-* [How to use](How-to-use)
+* [How to Use](How-to-Use)
 * [Login Page](Login-Page)
 * [Scripts Page](Scripts-Page)
 * [Settings Page](Settings-Page)
 * About Page
-* Commands output
+* Commands Output
 * Workflows
+* [How to Install CredentialManager Module](How-to-Install-CredentialManager-Module)
 
 ## Administrator's guide
 
 * [Deployment](Deployment)
 * Group Policy
-* [Custom translation](Custom-translation)
+* [Custom Translation](Custom-Translation)
 * Definitions files
   * Master definition file
     * Basic parameters
@@ -39,7 +40,7 @@
 
 ## Base module example
 
-* [Module Overview](Module-overview)
+* [Module Overview](Module-Overview)
 * [Get-Disk](Get-Disk)
 * [Get-Help](Get-Help)
 * [Invoke-CommandInSession](Invoke-CommandInSession)

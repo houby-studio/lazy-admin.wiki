@@ -31,4 +31,4 @@ If you previously saved credentials, Lazy Admin will load them on launch and all
 
 ## [Where next](Scripts-Page)
 
-Head over to [Scripts page](Scripts-Page) to learn more about main page, where you execute all the commands.
+Head over to [Scripts Page](Scripts-Page) to learn more about main page, where you execute all the commands.

@@ -51,7 +51,7 @@ _PowerShell_
 `Start-Process -FilePath ".\Lazy-Admin-Setup-X.X.X.exe" -ArgumentList '/LANGURL="http://share.contoso.local/de-de.json"'`
 
 Sets custom translation URL in `HKLM\SOFTWARE\Lazy Admin\CustomLanguageUrl`.  
-If parameter is not supplied, no registry value is created. Custom translation is not necessary, you can use languages already present in application. If you want to create your own translation, refer to [Custom translation](Custom-translation). Path to file can point to local file, network file or network URL.
+If parameter is not supplied, no registry value is created. Custom translation is not necessary, you can use languages already present in application. If you want to create your own translation, refer to [Custom Translation](Custom-Translation). Path to file can point to local file, network file or network URL.
 
 ## Install PowerShell Core
 

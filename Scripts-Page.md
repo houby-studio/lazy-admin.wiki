@@ -15,7 +15,7 @@ If you have master definition and its scripts definitions set up, you should see
     - Friendly Name
     - Description
 
-*Image 02*: With search bar, you can filter both commands table and history table. You can press **X** icon to clear search bar.
+*Image 02*: With search bar, you can filter both commands table and history table. You can press ❌ icon to clear search bar.
 <img src="img/Lazy-Admin-Scripts-002.png" alt="Lazy Admin Scripts Page Screenshot" width="100%" />
 
 - Using menu icon on the left from search bar, you can open application's menu, where commands can be filtered by the name of the definition file they belong to.
@@ -123,7 +123,7 @@ Lazy Admin can also display console output during execution, which is displayed 
 - Developers can include in their command's definition **progress** parameter, which forces you to view progress dialog no matter what. 
 - Users can toggle in their Settings to **Always display script progress.** to display progress dialog no matter what.
 
-![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) **WARNING** : Displaying progress may sometimes cause Lazy Admin to not register end of commands execution, which results in loading spinner to spin infinitely. If that happens, press **Escape** to cancel command. Use this function with caution.
+![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) **WARNING**: Displaying progress may sometimes cause Lazy Admin to not register end of commands execution, which results in loading spinner to spin infinitely. If that happens, press **Escape** to cancel command. Use this function with caution.
 
 *Image 10*: Progress spinner with progress text on bottom of the window.
 <img src="img/Lazy-Admin-Scripts-010.png" alt="Lazy Admin Scripts Page Screenshot" width="100%" />
