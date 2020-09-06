@@ -8,8 +8,8 @@
 
 * [How to use](How-to-use)
 * [Login Page](Login-Page)
-* Scripts Page
-* Settings Page
+* [Scripts Page](Scripts-Page)
+* [Settings Page](Settings-Page)
 * About Page
 * Commands output
 * Workflows
