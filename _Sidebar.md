@@ -10,7 +10,7 @@
 * [Login Page](Login-Page)
 * [Scripts Page](Scripts-Page)
 * [Settings Page](Settings-Page)
-* About Page
+* [About Page](About-Page)
 * Commands Output
 * Workflows
 * [How to Install CredentialManager Module](How-to-Install-CredentialManager-Module)
