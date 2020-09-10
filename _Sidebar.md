@@ -12,31 +12,32 @@
 * [Settings Page](Settings-Page)
 * [About Page](About-Page)
 * Commands Output
-* Workflows
+* [Workflows](Workflows)
 * [How to Install CredentialManager Module](How-to-Install-CredentialManager-Module)
+* [How to Install PowerShell Core](How-to-Install-PowerShell-Core)
 
 ## Administrator's guide
 
 * [Deployment](Deployment)
 * Group Policy
 * [Custom Translation](Custom-Translation)
-* Definitions files
-  * Master definition file
-    * Basic parameters
-  * Scripts definitions files
-    * Basic parameters
-    * Definitions parameters
+* Definitions Files
+  * Master Definition File
+    * Basic Parameters
+  * Scripts Definitions Files
+    * Basic Parameters
+    * Definitions Parameters
 
-## Developers
+## Contributor's reference
 
-* Setting up development environment
-* Contributing to project
+* Setting up Development Environment
+* Contributing to Project
 * Components
-  * Login Page breakdown
-  * Scripts Page breakdown
-  * Settings Page breakdown
-  * About Page breakdown
-  * Command execution
+  * Login Page Breakdown
+  * Scripts Page Breakdown
+  * Settings Page Breakdown
+  * About Page Breakdown
+  * Command Execution
 
 ## Base module example
 

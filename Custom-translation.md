@@ -24,6 +24,8 @@ You can create full or partial translation in JSON format just like those exampl
 - [Partial translation](https://github.com/houby-studio/lazy-admin/blob/master/src/i18n/custom-language-partial.json)
 - [Full translation](https://github.com/houby-studio/lazy-admin/blob/master/src/i18n/custom-language.json)
 
+You can export current English translation file in JSON format with DEBUG's function **Get language JSON**. Debug menu can be opened with **SHIFT+F11**.
+
 > ![#c5f015](https://via.placeholder.com/15/c5f015/000000?text=+) Note: If using partial translation, missing messages will be replaced by English version.
 
 # Scripts definitions

@@ -2,7 +2,7 @@ Scripts page is the most important part of the application. All of the magic hap
 
 > ![#c5f015](https://via.placeholder.com/15/c5f015/000000?text=+) Attention: Lazy Admin is quite simple and nearly anyone should be able to use it intuitively, but learning all about this page is heavily recommended to avoid any possible mistakes. Making unnecessary mistakes could lead to potential loses to your company, considering you are using such a powerful tool that PowerShell is.
 
-*Image 01*: Sample appearance of Scripts Page
+*Image 01*: Sample appearance of Scripts Page.
 <img src="img/Lazy-Admin-Scripts-001.png" alt="Lazy Admin Scripts Page Screenshot" width="100%" />
 
 ## Searching and Filtering commands
@@ -151,4 +151,4 @@ If workflow expects parameters from current results, you will be able to check v
 
 ## [Where next](Settings-Page)
 
-After reading all of what Scripts page has to offer, you are mostly set start using Lazy Admin. If you want to continue reading, you should head over to [Settings Page](Settings-Page) to learn about various settings you can configure in Lazy Admin.
+After reading all of what Scripts page has to offer, you are mostly set to start using Lazy Admin. If you want to continue reading, you should head over to [Settings Page](Settings-Page) to learn about various settings you can configure in Lazy Admin.
