@@ -52,14 +52,14 @@ function Set-SystemLocaleOverride ([bool]$UTF8)
 
 # Supported PowerShell version
 
-- Latest PowerShell Core
-- Windows PowerShell 5.1
+* Latest PowerShell Core
+* Windows PowerShell 5.1
 
 > ![#c5f015](https://via.placeholder.com/15/c5f015/000000?text=+) Note: PowerShell Core is installed when you run Lazy Admin installer with command line argument `/InstallPwsh`
 
 # Supported OS
 
-- Windows 10 64-bit
+* Windows 10 64-bit
 
 ## [Where next](How-to-Use)
 

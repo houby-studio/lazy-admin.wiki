@@ -11,7 +11,6 @@
 * [Scripts Page](Scripts-Page)
 * [Settings Page](Settings-Page)
 * [About Page](About-Page)
-* Commands Output
 * [Workflows](Workflows)
 * [How to Install CredentialManager Module](How-to-Install-CredentialManager-Module)
 * [How to Install PowerShell Core](How-to-Install-PowerShell-Core)

@@ -4,12 +4,12 @@ Many companies utilize multiple accounts for administrators. Very often administ
 
 If you provide administrator credentials in login form, Lazy Admin will create two things:
 
-- `$Global:CredentialObject`, which is `[System.Management.Automation.PSCredential]` and should be utilized with commands you use
-- `$Global:LazyAdminPSSession`, which is `[System.Object.PSSession]` created on your computer and should be utilized with commands, which don't support `-Credential` parameter and you do not want to use `Invoke-Command` to remote computer
+* `$Global:CredentialObject`, which is `[System.Management.Automation.PSCredential]` and should be utilized with commands you use
+* `$Global:LazyAdminPSSession`, which is `[System.Object.PSSession]` created on your computer and should be utilized with commands, which don't support `-Credential` parameter and you do not want to use `Invoke-Command` to remote computer
 
 If you decide to use arrow button and skip logging in with alternate credentials, you will be able to:
-- Run commands, which utilize `$Global:CredentialObject` with your current user.
-- You **won't** be able to run commands, which utilize `$Global:LazyAdminPSSession`, because you cannot create PSSession without providing credentials.
+* Run commands, which utilize `$Global:CredentialObject` with your current user.
+* You **won't** be able to run commands, which utilize `$Global:LazyAdminPSSession`, because you cannot create PSSession without providing credentials.
 
 ## Login with username and password
 

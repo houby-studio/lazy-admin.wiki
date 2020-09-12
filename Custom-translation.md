@@ -4,8 +4,8 @@ Learn more about languages in Lazy Admin and how to translate Lazy Admin to anot
 
 Application is currently available in the following languages:
 
-- English
-- Czech
+* English
+* Czech
 
 ## Add more
 
@@ -21,8 +21,8 @@ If you do not want to share your translation or want to deploy it immediately to
 
 You can create full or partial translation in JSON format just like those examples:
 
-- [Partial translation](https://github.com/houby-studio/lazy-admin/blob/master/src/i18n/custom-language-partial.json)
-- [Full translation](https://github.com/houby-studio/lazy-admin/blob/master/src/i18n/custom-language.json)
+* [Partial translation](https://github.com/houby-studio/lazy-admin/blob/master/src/i18n/custom-language-partial.json)
+* [Full translation](https://github.com/houby-studio/lazy-admin/blob/master/src/i18n/custom-language.json)
 
 You can export current English translation file in JSON format with DEBUG's function **Get language JSON**. Debug menu can be opened with **SHIFT+F11**.
 

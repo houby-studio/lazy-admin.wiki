@@ -6,8 +6,8 @@ We provide EXE installer, which may be deployed and customized with command line
 
 **We use NSIS as installer provider, which works, but carries some caveats:**
 
- - Parameters `/S` and `/D` are case sensitive
- - Installation path paramater `/D` must be last parameter if used
+* Parameters `/S` and `/D` are case sensitive
+* Installation path paramater `/D` must be last parameter if used
 
 ## Silent installation
 

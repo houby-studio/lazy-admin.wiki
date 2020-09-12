@@ -5,9 +5,9 @@ Simple page containing information about versions and button to manually start u
 All updates are automatic, but can be forced with **Update** button.
 
 Here are the rules for automatic rules:
-- **Application** update checks for update on each application launch.
-- **Master and scripts** definitions are checked once a day on application launch.
-- **Custom language translation** update is checked once a day on application launch.
+* **Application** update checks for update on each application launch.
+* **Master and scripts** definitions are checked once a day on application launch.
+* **Custom language translation** update is checked once a day on application launch.
 
 ## Versions
 

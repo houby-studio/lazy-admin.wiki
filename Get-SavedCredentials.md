@@ -12,6 +12,6 @@
 
 # Return Codes
 
-- 10011001: Saved credentials found and returned in Output Object.
-- 10011002: CredentialManager Module loaded but no saved credentials were found.
-- 10013001: CredentialManager Module couldn't be imported. It is most likely not installed.
+* 10011001: Saved credentials found and returned in Output Object.
+* 10011002: CredentialManager Module loaded but no saved credentials were found.
+* 10013001: CredentialManager Module couldn't be imported. It is most likely not installed.
