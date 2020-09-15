@@ -13,11 +13,11 @@ You can either read the short overview on this page or you can read detailed pag
 * [How to Install CredentialManager Module](How-to-Install-CredentialManager-Module)
 * [How to Install PowerShell Core](How-to-Install-PowerShell-Core)
 
-# Complete overview
+# Complete Overview
 
 Lazy Admin is an application, which allows you to use functions and scripts easily, without dealing with console. It is still mainly application for administrators or helpdesk operators. Depending on commands defined by your PowerShell developer, actions performed within Lazy Admin still may have big impact on your environment and your company. You should always use Lazy Admin with caution and be fully informed by experienced coworkers or consultants.
 
-## Login page
+## [Login Page](Login-Page)
 
 When you launch Lazy Admin, you will land on Login Page. You can enter your credentials for privileged account, which will be used to perform administrative tasks on computers or other resources within your company. If you already launched Lazy Admin with privileged account, you can skip loggin by toggling **Login button** with **Skip button** on the side of the button. If you skip login, certain commands may be unavailable, because PowerShell session cannot be created on your computer, which may be utilized by some commands.  
 If you have installed CredentialManager module on your computer, your credentials can be saved in [Windows Credential Manager](https://support.microsoft.com/en-us/help/4026814/windows-accessing-credential-manager), meaning you do not have to enter your credentials again on your next Lazy Admin launch. If you change your password, you can either change it in Credential manager, or hit **Change user button** to enter your new credentials.
@@ -26,7 +26,7 @@ You can also change display language on Login Page.
 
 If you need [more information about Login Page, you can read them on **Login Page** wiki page](Login-Page).
 
-## Scripts Page
+## [Scripts Page](Scripts-Page)
 
 After you log in the Lazy Admin, you will see table of scripts you can run. Each commands is displayed in separate row, displaying its icon, commands name, friendly name, description and help and launch buttons.
 
@@ -58,10 +58,50 @@ Each command you run is saved to history. History tab can be accessed by pressin
 
 If you need [more information about Scripts Page, you can read them on **Scripts Page** wiki page](Scripts-Page). We highly recommend to read all information for this page, as it is crucial part of the application.
 
-## Settings Page
+## [Settings Page](Settings-Page)
 
 Settings Page can be accesed with **Settings** button from Application's left menu.
 
-## About Page
+On Settings Page, you will be able to customize all settings for Lazy Admin.
+
+Each setting is descriptive on its own, but you can read all the details for each one on [Settings Page](Settings-Page).
+
+* [Always require confirmation before script execution](Settings-Page#always-require-confirmation-before-script-execution)
+* [Display input parameters in dense layout](Settings-Page#display-input-parameters-in-dense-layout)
+* [Display tables in dense layout](Settings-Page#display-tables-in-dense-layout)
+* [Always display script progress](Settings-Page#always-display-script-progress)
+* [Log executed commands](Settings-Page#log-executed-commands)
+* [Log command results](Settings-Page#log-command-results)
+* [Number of commands in history](Settings-Page#number-of-commands-in-history)
+* [Language](Settings-Page#language)
+
+## [About Page](About-Page)
 
 About Page can be accesed with **About** button from Application's left menu.
+
+On About Page, you will be able to view Application's and definitions' versions and manually check for updates.
+
+List of updates, which happens automatically:
+
+* Application update
+* Master definition update
+* Scripts definitions updates
+* Custom language update
+
+When you press **Update** button, you will force update for application and definitions.
+
+## [Workflows](Workflows)
+
+Workflows are special types of command definitions, which allows you to chain multiple commands together, passing results from previous commands as parameters to next one.
+
+Workflows are more complex, that is why there is separate page for them. If you end up using workflows, please read all the details on [Workflows](Workflows) wiki page.
+
+## Optional components
+
+If you want to save your credentials for logging in to Lazy Admin, you need to have CredentialManager module installed. For more information, read [How to Install CredentialManager Module](How-to-Install-CredentialManager-Module).
+
+We recommend you to use new **PowerShell Core**, instead of **Windows PowerShell**. For more information, read [How to Install PowerShell Core](How-to-Install-PowerShell-Core.md).
+
+## [Where next](Login-Page)
+
+If you still need more information, continue reading detailed pages about each component. Head over to [Login Page](Login-Page) to learn more about using alternate credentials to be used within Lazy Admin.

@@ -2,25 +2,25 @@ Settings page can be accessed via application's left menu, which is opened with 
 
 Settings page contains following options.
 
-## Always require confirmation before script execution.
+## Always require confirmation before script execution
 
 ✔ If you check this option, you will always get [**Confirmation**](Scripts-Page#confirmation) dialog before executing your command. It is recommended to use this option, so you can review full command before you actually run it.  
 
 ❌ If you do not check this option, you won't get [**Confirmation**](Scripts-Page#confirmation) dialog by default. You will get [**Confirmation**](Scripts-Page#confirmation) dialog only if command's definition forces it by using **alwaysConfirm** parameter.
 
-## Display input parameters in dense layout.
+## Display input parameters in dense layout
 
 ✔ If you check this option, input elements will be displayed with dense attribute, being smaller and having less space in between. Certain elements may be harder to click, but more parameters fit in the window.  
 
 ❌ If you do not check this option, input elements will be displayed normal sized with normal spacing.
 
-## Display tables in dense layout.
+## Display tables in dense layout
 
 ✔ If you check this option, scripts and results tables' rows will be displayed with dense attribute, being smaller.  
 
 ❌ If you do not check this option, scripts and results tables' rows will be displayed normal sized.
 
-## Always display script progress.
+## Always display script progress
 
 ✔ If you check this option, you will always get [**Progress**](Scripts-Page#progress) dialog when running command.  
 
