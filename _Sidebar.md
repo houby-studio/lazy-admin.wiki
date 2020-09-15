@@ -18,7 +18,7 @@
 ## Administrator's guide
 
 * [Deployment](Deployment)
-* Group Policy
+* [Group Policy](Group-Policy)
 * [Custom Translation](Custom-Translation)
 * Definitions Files
   * Master Definition File
