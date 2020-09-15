@@ -13,6 +13,6 @@ Here are the rules for automatic rules:
 
 On About page, you will see Lazy Admin's version, your master definition version and each of your scripts definition file version.
 
-## [Where next](Commands-Output)
+## [Where next](Workflows)
 
-Head over to [Commands Output](Commands-Output) to learn more about how commands' output is handled by Lazy Admin.
+Head over to [Workflows](Workflows) to learn more about workflow commands.
