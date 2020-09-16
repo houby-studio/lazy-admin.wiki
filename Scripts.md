@@ -1,1 +1,0 @@
-Information about applications internal scripts.
