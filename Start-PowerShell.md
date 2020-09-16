@@ -17,6 +17,7 @@ Start-Process powershell.exe -WindowStyle Hidden -Credential $Global:CredentialO
 # PowerShell help: Start-Process
 
 ## SYNOPSIS
+Starts one or more processes on the local computer.
 
 ## SYNTAX
 
