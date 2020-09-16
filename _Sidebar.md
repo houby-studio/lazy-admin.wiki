@@ -20,7 +20,7 @@
 * [Deployment](Deployment)
 * [Group Policy](Group-Policy)
 * [Custom Translation](Custom-Translation)
-* Definitions Files
+* [Definitions Files](Definitions-Files)
   * Master Definition File
     * Basic Parameters
   * Scripts Definitions Files
@@ -37,6 +37,9 @@
   * Settings Page Breakdown
   * About Page Breakdown
   * Command Execution
+* [Get SavedCredentials](Get-SavedCredentials)
+* [Scripts definitions update workflow](Scripts-definitions-update-workflow)
+
 
 ## Base module example
 
