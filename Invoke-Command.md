@@ -20,7 +20,7 @@ Required: true
 
 ***
 
-# Invoke-Command
+# PowerShell help: Invoke-Command
 
 ## SYNOPSIS
 Displays information about Windows PowerShell commands and concepts.
