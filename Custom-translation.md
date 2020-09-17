@@ -44,7 +44,3 @@ All you have to do, is to include your custom language in those definitions, eit
     "de-de": "Basisbefehle"
 }
 ```
-
-## [Where next](Definitions-Files)
-
-Now head over to [Definitions Files](Definitions-Files) to learn everything about creating definitions.

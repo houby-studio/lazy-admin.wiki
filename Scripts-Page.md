@@ -8,7 +8,7 @@ Scripts page is the most important part of the application. All of the magic hap
 ## Searching and Filtering commands
 
 If you have master definition and its scripts definitions set up, you should see table of commands, which can be filtered in two ways.  
-> ![#c5f015](https://via.placeholder.com/15/c5f015/000000?text=+) Note: Developers may read more how to setup definitions on [Definitions files](Definitions-files).
+> ![#c5f015](https://via.placeholder.com/15/c5f015/000000?text=+) Note: Developers may read more how to setup definitions on [Definitions](Definitions).
 
 * Using search bar in the title bar, you can filter commands based on:
     * Command Name
@@ -70,7 +70,7 @@ This dialog may contain 3 different parts.
   * Select
   * Multiselect
 
-> ![#c5f015](https://via.placeholder.com/15/c5f015/000000?text=+) Note: Detailed information about parameter types can be found on [Definitions parameters](Definitions-parameters).
+> ![#c5f015](https://via.placeholder.com/15/c5f015/000000?text=+) Note: Detailed information about parameter types can be found on [Scripts Definitions Files](Scripts-Definitions-Files#parameter-types).
 
 *Image 08*: Sample command with all of the possible input types.
 <img src="img/Lazy-Admin-Scripts-008.png" alt="Lazy Admin Scripts Page Screenshot" width="100%" />

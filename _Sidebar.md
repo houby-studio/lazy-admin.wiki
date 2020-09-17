@@ -20,12 +20,9 @@
 * [Deployment](Deployment)
 * [Group Policy](Group-Policy)
 * [Custom Translation](Custom-Translation)
-* [Definitions Files](Definitions-Files)
-  * Master Definition File
-    * Basic Parameters
-  * Scripts Definitions Files
-    * Basic Parameters
-    * Definitions Parameters
+* [Definitions](Definitions)
+  * [Master Definition File](Master-Definition-File)
+  * [Scripts Definitions Files](Scripts-Definitions-Files)
 
 ## Contributor's reference
 

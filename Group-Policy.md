@@ -30,7 +30,7 @@ Currently you can set two values via GPO.
 
 This settings allows you to specify full path to master definition file. The location can be on local storage, network share or on web server.
 
-Master definition file contains URLs to all scripts definition files, which are used within your company. You can read more about definition files on [Definitions Files](Definitions-Files) wiki page.
+Master definition file contains URLs to all scripts definition files, which are used within your company. You can read more about definition files on [Definitions](Definitions) wiki page.
 
 ## CustomLanguageUrlPolicy
 
